@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>SHUVOJIT STORE — Your Digital World</title>
+  <meta name="description" content="Discover apps, games, software and AI tools at SHUVOJIT STORE.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="SHUVOJIT STORE home">
+      <span class="brand-mark">S</span><span>SHUVOJIT <b>STORE</b></span>
+    </a>
+    <nav><a href="#explore">Explore</a><a href="#categories">Categories</a><a href="#about">About</a></nav>
+    <a class="admin-link" href="#admin">Admin</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> YOUR DIGITAL WORLD</span>
+        <h1>Discover your next<br><span>favorite app.</span></h1>
+        <p>Explore apps, games, desktop software and useful AI tools — all in one place.</p>
+        <a class="primary-btn" href="#explore">Explore collection <span>↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="app-tile tile-blue">✦</div><div class="app-tile tile-red">⌘</div>
+        <div class="store-card"><span class="store-icon">S</span><strong>SHUVOJIT<br>STORE</strong><small>APPS • GAMES • TOOLS</small></div>
+      </div>
+    </section>
+
+    <section class="search-row" id="explore">
+      <div><span class="section-kicker">THE COLLECTION</span><h2>Explore digital products</h2></div>
+      <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search apps, games, software..."></label>
+    </section>
+
+    <section class="categories" id="categories" aria-label="Categories">
+      <button class="category active" data-category="All">✦ <span>All</span></button>
+      <button class="category" data-category="Android">▣ <span>Android</span></button>
+      <button class="category" data-category="PC Software">▤ <span>PC Software</span></button>
+      <button class="category" data-category="Games">♟ <span>Games</span></button>
+      <button class="category" data-category="AI Tools">✧ <span>AI Tools</span></button>
+      <button class="category" data-category="Utilities">⚙ <span>Utilities</span></button>
+    </section>
+
+    <section class="listing">
+      <div class="listing-head"><h2>Featured downloads</h2><span id="resultCount">4 products</span></div>
+      <div class="app-grid" id="appGrid"></div>
+      <p class="empty hidden" id="emptyState">No products found. Try another search.</p>
+    </section>
+
+    <section class="notice">
+      <div class="notice-icon">✓</div>
+      <div><strong>Download responsibly</strong><p>Only download software from trusted sources. Each publisher is responsible for the files they distribute.</p></div>
+    </section>
+
+    <section class="about" id="about">
+      <span class="section-kicker">ABOUT THE STORE</span>
+      <h2>A simpler place to discover digital tools.</h2>
+      <p>SHUVOJIT STORE is an independent digital marketplace concept for discovering apps, games, software and AI tools.</p>
+    </section>
+
+    <section class="admin-preview" id="admin">
+      <div><span class="section-kicker">STORE MANAGEMENT</span><h2>Publisher dashboard</h2><p>The secure upload dashboard will be connected in the next development phase.</p></div>
+      <span class="locked">ADMIN SYSTEM · COMING NEXT</span>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">S</span><span>SHUVOJIT <b>STORE</b></span></a><span>© <span id="year"></span> SHUVOJIT STORE. All rights reserved.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
